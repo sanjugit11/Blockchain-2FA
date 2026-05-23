@@ -1,0 +1,41 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/data/2026/encrypto/blockchain 2FA/Blockchain/contracts/TwoFactorAuth.sol": {
+      "lastModificationDate": 1779528044957,
+      "contentHash": "14232ad58fb5145f2393bec421ed3762",
+      "sourceName": "contracts/TwoFactorAuth.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "Blockchain2FA"
+      ]
+    }
+  }
+}

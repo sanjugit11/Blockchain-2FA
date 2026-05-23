@@ -1,0 +1,212 @@
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.subtitle {
+  margin: 0;
+  max-width: 46rem;
+  color: var(--text);
+}
+
+.wallet-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.wallet-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--code-bg);
+  min-width: 240px;
+}
+
+.wallet-card .label,
+.meta-label {
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.wallet-card strong,
+.contract-meta p {
+  font-size: 0.98rem;
+  word-break: break-all;
+}
+
+.wallet-card .network {
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  background: var(--accent);
+  color: white;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow);
+}
+
+.button.primary {
+  background: #d513c0;
+  color: white;
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.status-card,
+.card {
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  background: var(--bg);
+}
+
+.status-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+}
+
+.status-card h2,
+.card h2 {
+  margin-top: 0;
+}
+
+.contract-meta {
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contract-warning {
+  color: #c44d4d;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--text-h);
+  text-align: left;
+}
+
+.card input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--code-bg);
+  color: var(--text-h);
+  font-size: 1rem;
+}
+
+.card input:focus {
+  outline: 3px solid rgba(170, 59, 255, 0.18);
+}
+
+.info-line {
+  margin-top: 18px;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.otp-box {
+  margin-top: 18px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  border: 1px solid var(--accent);
+  display: grid;
+  gap: 10px;
+  justify-content: stretch;
+}
+
+.otp-box span {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.otp-box small {
+  color: var(--text);
+}
+
+.otp-box.secondary {
+  background: var(--accent-bg);
+}
+
+@media (max-width: 1080px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .app-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .wallet-panel {
+    align-items: stretch;
+  }
+}
