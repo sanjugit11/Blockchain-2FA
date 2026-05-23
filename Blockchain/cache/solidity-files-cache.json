@@ -2,8 +2,8 @@
   "_format": "hh-sol-cache-2",
   "files": {
     "/data/2026/encrypto/blockchain 2FA/Blockchain/contracts/TwoFactorAuth.sol": {
-      "lastModificationDate": 1779528044957,
-      "contentHash": "14232ad58fb5145f2393bec421ed3762",
+      "lastModificationDate": 1779555674034,
+      "contentHash": "3121cce1278e17ca99dae8ac736692f3",
       "sourceName": "contracts/TwoFactorAuth.sol",
       "solcConfig": {
         "version": "0.8.20",

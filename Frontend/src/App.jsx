@@ -4,8 +4,7 @@ import './App.css'
 
 // Vite exposes env variables prefixed with VITE_ through `import.meta.env`.
 // Do NOT use `dotenv` inside client-side React code — that runs in the browser.
-const CONTRACT_ADDRESS = import.meta.env.VITE_CONTRACT_ADDRESS || ''
-console.log('Using contract address:', CONTRACT_ADDRESS)
+const CONTRACT_ADDRESS = "0x46d4d04A0D668B90C758fE77C11669D4504Dfcfb"
 const TIME_STEP_SECONDS = 30
 
 const contractAbi = [
@@ -373,7 +372,7 @@ function App() {
         <section className="card">
           <h2>OTP generation</h2>
           <p>Generate a one-time password from your seed and the current time window.</p>
-          <form onSubmit={handleGenerateOtp} className="form-grid">
+          {/* <form onSubmit={handleGenerateOtp} className="form-grid">
             <label>
               OTP seed
               <input
@@ -385,7 +384,7 @@ function App() {
             <button className="button primary" type="submit">
               Generate OTP
             </button>
-          </form>
+          </form> */}
           {generatedOtp && (
             <div className="otp-box">
               <span>{generatedOtp}</span>

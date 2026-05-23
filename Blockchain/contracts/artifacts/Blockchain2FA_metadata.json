@@ -1,6 +1,6 @@
 {
 	"compiler": {
-		"version": "0.8.34+commit.80d5c536"
+		"version": "0.8.20+commit.a1b79de6"
 	},
 	"language": "Solidity",
 	"output": {
@@ -231,7 +231,7 @@
 		"compilationTarget": {
 			"TwoFactorAuth.sol": "Blockchain2FA"
 		},
-		"evmVersion": "osaka",
+		"evmVersion": "shanghai",
 		"libraries": {},
 		"metadata": {
 			"bytecodeHash": "ipfs"
@@ -244,11 +244,11 @@
 	},
 	"sources": {
 		"TwoFactorAuth.sol": {
-			"keccak256": "0x4ecb00d29b7358b8f8d722bd2b0754360ee222e23df7dd7399b19b2e825ea7ba",
+			"keccak256": "0x23887e4ced1a018b5d8a6090ff1d2c8a5ac2779a82de2b0062d036e4beeeaf3b",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://0fc85fa350c529553c084e8280677ffd2683fee03c7788ab2bdf7d24c81b1c15",
-				"dweb:/ipfs/QmYSN31X2KrCB9qBtMfJMR4Rd2vhi3aVJUnyiu59yJStqQ"
+				"bzz-raw://184ab418ee966b565ed22d81ecae64af2b1e14b95f673bdb91871a0adf3b910d",
+				"dweb:/ipfs/QmQgAUombaWriccQVaw4E3MZzRKsmHo9c4kzwJNYGK6DoU"
 			]
 		}
 	},
