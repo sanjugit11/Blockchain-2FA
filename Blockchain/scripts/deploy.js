@@ -17,7 +17,7 @@ async function main() {
 
     console.log("Smart Contract deployed successfully to address:", address);
 
-    const frontendEnvPath = path.resolve(__dirname, "../Frontend/.env");
+    const frontendEnvPath = path.resolve(__dirname, "../../Frontend/.env");
     let frontendEnv = "";
     if (fs.existsSync(frontendEnvPath)) {
         frontendEnv = fs.readFileSync(frontendEnvPath, "utf8");
